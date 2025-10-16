@@ -1,0 +1,167 @@
+{
+  "cards": [
+    {
+      "imagesKey": "tera",
+      "title": "Elora 1Lt",
+      "subtitle": "Tanpa DP",
+      "sub": "",
+      "price": "2",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "60m²",
+        "buildingSize": "33m²",
+        "bedrooms": "2",
+        "bathrooms": "1"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Teradamai (1lantai)%20https://marketingharapanindah.id/&type=phone_number&app_absent=0",
+      "sitelinks": "teradamai"
+    },
+    {
+      "imagesKey": "elora",
+      "title": "Elora 2Lt",
+      "subtitle": "Tanpa DP",
+      "sub": "",
+      "price": "3",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "60m²",
+        "buildingSize": "33m²",
+        "bedrooms": "2",
+        "bathrooms": "1"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Elora(2lantai)%20https://marketingharapanindah.id/&type=phone_number&app_absent=0"
+    },
+    {
+      "imagesKey": "kana",
+      "title": "Kana",
+      "subtitle": "Tanpa DP & Subsidi Biaya KPR",
+      "price": "5",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "40m²",
+        "buildingSize": "48m²",
+        "bedrooms": "2",
+        "bathrooms": "2"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20kana%20https://marketingharapanindah.id/&type=phone_number&app_absent=0",
+      "sitelinks": "kana"
+    },
+    {
+      "imagesKey": "viola",
+      "title": "Viola ",
+      "subtitle": "Soft DP",
+      "price": "5",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "55m²",
+        "buildingSize": "69m²",
+        "bedrooms": "3",
+        "bathrooms": "2"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Viola%20https://marketingharapanindah.id/&type=phone_number&app_absent=0"
+    },
+    {
+      "imagesKey": "nishi",
+      "title": "Asera Nishi",
+      "subtitle": "Subsidi DP",
+      "price": "6",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "60m²",
+        "buildingSize": "55m²",
+        "bedrooms": "2",
+        "bathrooms": "2"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Nishi%20https://marketingharapanindah.id/&type=phone_number&app_absent=0",
+      "sitelinks": "asera"
+    },
+    {
+      "imagesKey": "nismara",
+      "title": "Nismara",
+      "subtitle": "-",
+      "price": "6",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "66m²",
+        "buildingSize": "65m²",
+        "bedrooms": "2",
+        "bathrooms": "1"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Nismara%20https://marketingharapanindah.id/&type=phone_number&app_absent=0",
+      "sitelinks": "nismara"
+    },
+    {
+      "imagesKey": "hoshi",
+      "title": "Hoshi",
+      "subtitle": "Subsidi DP",
+      "price": "7",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "60m²",
+        "buildingSize": "55m²",
+        "bedrooms": "2",
+        "bathrooms": "2"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Hohsi%20https://marketingharapanindah.id/&type=phone_number&app_absent=0",
+      "sitelinks": "hoshi"
+    },
+    {
+      "imagesKey": "lavesh",
+      "title": "Lavesh",
+      "subtitle": "Subsidi DP",
+      "price": "7",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "75m²",
+        "buildingSize": "55m²",
+        "bedrooms": "2",
+        "bathrooms": "2"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Lavesh%20https://marketingharapanindah.id/&type=phone_number&app_absent=0",
+      "sitelinks": "lavesh"
+    },
+
+    {
+      "imagesKey": "vanica",
+      "title": "Vanica ",
+      "subtitle": "Soft DP",
+      "price": "7,9",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "91m²",
+        "buildingSize": "95m²",
+        "bedrooms": "3+1",
+        "bathrooms": "2"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Vanica%20https://marketingharapanindah.id/&type=phone_number&app_absent=0"
+    },
+    {
+      "imagesKey": "jasmia",
+      "title": "Jasmia",
+      "subtitle": "Soft DP",
+      "price": "12",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "192m²",
+        "buildingSize": "223m²",
+        "bedrooms": "3",
+        "bathrooms": "2"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20jasmia%20https://marketingharapanindah.id/&type=phone_number&app_absent=0"
+    },
+    {
+      "imagesKey": "curtina",
+      "title": "Ruko Curtina",
+      "subtitle": "Tanpa DP",
+      "price": "4.6",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "56m²",
+        "buildingSize": "69m²",
+        "bedrooms": "0",
+        "bathrooms": "2"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Ruko+curtina%20https://marketingharapanindah.id/&type=phone_number&app_absent=0"
+    }
+  ]
+}

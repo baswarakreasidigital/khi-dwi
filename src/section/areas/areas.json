@@ -1,0 +1,32 @@
+{
+  "cards": [
+    {
+      "imagesKey": "casajardin",
+      "title": "Casajardin",
+      "subtitle": "Tanpa DP",
+      "price": "3",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "72m²",
+        "buildingSize": "32m²",
+        "bedrooms": "2",
+        "bathrooms": "1"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Casajardin%20https://marketingharapanindah.id/&type=phone_number&app_absent=0"
+    },
+    {
+      "imagesKey": "paris",
+      "title": "Paris",
+      "subtitle": "Tanpa DP",
+      "price": "3",
+      "subprice": "Juta/Bulan",
+      "details": {
+        "area": "60m²",
+        "buildingSize": "39m²",
+        "bedrooms": "3",
+        "bathrooms": "1"
+      },
+      "whatsappLink": "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Paris%20https://marketingharapanindah.id/&type=phone_number&app_absent=0"
+    }
+  ]
+}
