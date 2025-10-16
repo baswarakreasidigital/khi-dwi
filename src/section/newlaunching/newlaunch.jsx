@@ -10,8 +10,15 @@ import {
 import { faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 import "./newlaunch.scss";
 import navara from "./Kendy.png";
+import promoNewMobile from "./KHI2 promo deals (1).webp";
+import promoNewDesktop from "./KHI2 promo deals (2).webp";
 
 const newlaunch = () => {
+  const wapromo = () => {
+    const whatsappLink =
+      "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru(Promo+Exclusive+Deals)%20https://marketingharapanindah.id/&type=phone_number&app_absent=0";
+    window.location.href = whatsappLink;
+  };
   const handleConsultationClick = () => {
     const whatsappLink =
       "https://api.whatsapp.com/send/?phone=6281934168522&text=Halo%20Marketing%20Harapan%20Indah,%20Saya%C2%A0bisa%20minta%20detail%20Katalog,%20Simulasi%20dan%20Promo%20terbaru%20Rumah%20Navara%20https://marketingharapanindah.id/&type=phone_number&app_absent=0";
@@ -19,6 +26,25 @@ const newlaunch = () => {
   };
   return (
     <div className="newlaunch">
+      <div className="container-new-promo" id="promo-exclusive">
+        <h1 className="promo-title"> PROMO EXCLUSIVE DEALS</h1>
+        <img
+          className="promo-new-mobile"
+          src={promoNewMobile}
+          alt="Promo New Mobile"
+        />
+        <img
+          className="promo-new-desktop"
+          src={promoNewDesktop}
+          alt="Promo New Desktop"
+        />
+        <div className="buttonwa">
+          <button onClick={wapromo} className="whatsapp">
+            <FontAwesomeIcon icon={faWhatsapp} />
+            &nbsp;&nbsp; Whatsapp
+          </button>
+        </div>
+      </div>
       <div id="navara" className=" containerNew3">
         <div className="containercontent">
           <div className="header">
